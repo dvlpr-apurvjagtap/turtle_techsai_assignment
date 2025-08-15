@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:turtle_techsai_assign/presentation/navigation/bottom_navbar.dart';
+import 'package:turtle_techsai_assign/navigation/bottom_navbar.dart';
 
 void main() {
   runApp(const MyApp());
